@@ -1,0 +1,104 @@
+:root{
+    --bg_ichika: #fffb94;
+    --bg_nino: #f8b0ff;
+    --bg_miku: #8ce2ff;
+    --bg_yotsuba: #8cff98;
+    --bg_itsuki: #ff8282;
+}
+
+/* ----------------------------------------------BODY */
+body {
+    margin: 0;
+    line-height: 1.5;
+    background-color: #F4F4F6;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111111;
+}
+
+.ichika-page {
+    background-color: var(--bg_ichika);
+}
+
+.nino-page {
+    background-color: var(--bg_nino);
+}
+
+.miku-page {
+    background-color: var(--bg_miku);
+}
+
+.yotsuba-page {
+    background-color: var(--bg_yotsuba);
+}
+
+.itsuki-page {
+    background-color: var(--bg_itsuki);
+}
+
+.character-card {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 24px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.ichika-page .character-card {
+    background-color: #fffdc9;
+}
+
+.nino-page .character-card {
+    background-color: #fcd8ff;
+}
+
+.miku-page .character-card {
+    background-color: #c6f1ff;
+}
+
+.yotsuba-page .character-card {
+    background-color: #c6ffcc;
+}
+
+.itsuki-page .character-card {
+    background-color: #ffc1c1;
+}
+
+/* -----------------------------------------CHARACTERS */
+
+/*display images side by side*/
+.characters {
+    display: flex;
+    gap: 10px;
+    padding-right: 50px;
+}
+
+.characters > section {
+    flex: 1;
+    min-width: 0;
+}
+
+.characters > section > h2 {
+    padding-left: 100px;
+}
+
+/*images too wide on left side, text displaced to fit*/
+.characters details > h2,
+.characters details > section {
+    padding-left: 100px;
+}
+
+.characters img {
+    width: 100%;
+    height: auto;
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+/*----------------------------------------------LOGO*/
+.logo {
+    display: block;
+    width: 350px;
+    height: auto;
+    margin: 0 auto;
+}
