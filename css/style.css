@@ -103,12 +103,14 @@ body {
 
 .characters {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 10px;
-    padding-right: 50px;
+    padding: 0 16px;
 }
 
 .characters > section {
-    flex: 1;
+    flex: 0 0 220px;
     min-width: 0;
 }
 
@@ -120,12 +122,28 @@ body {
     padding-left: 100px;
 }
 
+.characters > section > a {
+    display: block;
+}
+
 .characters img {
+    display: block;
     width: 100%;
     height: auto;
-    flex: 1;
-    min-width: 0;
-    text-align: center;
+}
+
+@media (max-width: 1200px) {
+    .characters > section > h2 {
+        padding-left: 0;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .logo {
+        max-width: calc(100% - 32px);
+        height: auto;
+    }
 }
 
 /*----------------------------------------------LOGO*/
