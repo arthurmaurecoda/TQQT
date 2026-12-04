@@ -114,6 +114,12 @@ body {
     min-width: 0;
 }
 
+@media (min-width: 1172px) {
+    .characters > section {
+        flex: 0 0 calc(20% - 8px);
+    }
+}
+
 .characters > section > h2 {
     padding-left: 100px;
 }
