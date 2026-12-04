@@ -4,6 +4,11 @@
     --bg_miku: #8ce2ff;
     --bg_yotsuba: #8cff98;
     --bg_itsuki: #ff8282;
+    --mainbg_ichika: #fffbce;
+    --mainbg_nino: #fac8ff;
+    --mainbg_miku: #b6edff;
+    --mainbg_yotsuba: #baffc1;
+    --mainbg_itsuki: #ffc1c1;
 }
 
 /* ----------------------------------------------BODY */
@@ -11,7 +16,7 @@ body {
     margin: 0;
     line-height: 1.5;
     background-color: #F4F4F6;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Quintessential", serif;
     color: #111111;
 }
 /*-----------------------------------------CHARACTER BGS*/
@@ -109,6 +114,29 @@ body {
 .characters > section {
     flex: 0 0 220px;
     min-width: 0;
+    box-sizing: border-box;
+    padding: 12px;
+    border-radius: 20px;
+}
+
+.characters > section:nth-child(1) {
+    background: linear-gradient(var(--mainbg_ichika), var(--bg_ichika));
+}
+
+.characters > section:nth-child(2) {
+    background: linear-gradient(var(--mainbg_nino), var(--bg_nino));
+}
+
+.characters > section:nth-child(3) {
+    background: linear-gradient(var(--mainbg_miku), var(--bg_miku));
+}
+
+.characters > section:nth-child(4) {
+    background: linear-gradient(var(--mainbg_yotsuba), var(--bg_yotsuba));
+}
+
+.characters > section:nth-child(5) {
+    background: linear-gradient(var(--mainbg_itsuki), var(--bg_itsuki));
 }
 
 @media (min-width: 1172px) {
