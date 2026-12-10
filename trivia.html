@@ -13,7 +13,8 @@
 </head>
 <!-- -------------------------------------------------------------------------- PAGE BODY -->
 <body class="trivia-page">
-    <!-- -------------------------------------------------------------------------- SITE MENU -->
+    <!-- -------------------------------------------------------------------------- SITE MENU
+         The button opens the navigation menu. -->
     <header class="entete">
         <button id="burger" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">☰</button>
         <nav class="menu" id="site-menu" aria-label="Site menu">
@@ -28,8 +29,10 @@
         </nav>
     </header>
     <main class="trivia-content">
+        <!-- ---------------------------------------------------------------------- LOGO LINK
+             Goes back to the homepage and changes for dark mode. -->
         <a class="trivia-home" href="index.html" aria-label="Return to homepage">
-            <img src="img/LOGO.png" alt="logo">
+            <img src="img/LOGO.png" data-light-src="img/LOGO.png" data-dark-src="img/LOGOdark.png" alt="logo">
         </a>
         <h1>Trivia</h1>
         <form class="trivia-form">

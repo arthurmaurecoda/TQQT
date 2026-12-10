@@ -1,4 +1,5 @@
-/*--------------------------------------------------------------------------COLOR VARIABLES */
+/*--------------------------------------------------------------------------COLOR VARIABLES
+  Light and dark colors used throughout the pages. */
 :root{
     --bg_ichika: #fffb94;
     --bg_nino: #f8b0ff;
@@ -31,7 +32,8 @@
     --surface-border: rgba(245, 245, 245, 0.22);
 }
 
-/*----------------------------------------------------------------------------------BODIES */
+/*----------------------------------------------------------------------------------BODIES
+  Basic page layout and character page backgrounds. */
 body {
     margin: 0;
     min-height: 100vh;
@@ -84,7 +86,8 @@ body {
     outline-offset: 3px;
 }
 
-/*--------------------------------------------------------------------------SITE MENU */
+/*--------------------------------------------------------------------------SITE MENU
+  The header and dropdown menu. */
 .entete {
     position: relative;
     z-index: 20;
@@ -168,7 +171,8 @@ body {
     }
 }
 
-/*---------------------------------------------------------------FOOTER */
+/*---------------------------------------------------------------FOOTER
+  The footer image shared by every page. */
 .site-footer {
     margin-top: 32px;
 }
@@ -183,7 +187,8 @@ body {
     object-position: center center;
 }
 
-/*------------------------------------------------------------CHARACTER CARDS */
+/*------------------------------------------------------------CHARACTER CARDS
+  Layout for the character detail pages. */
 .character-page-layout {
     display: grid;
     grid-template-columns: minmax(0, calc(50% - 379px)) minmax(0, 1fr);
@@ -305,7 +310,8 @@ body {
     transform: scale(1.5);
 }
 
-/*--------------------------------------------------------------------------------CHARACTERS */
+/*--------------------------------------------------------------------------------CHARACTERS
+  Character cards shown on the homepage. */
 
 .characters {
     display: flex;
@@ -386,7 +392,8 @@ body {
     }
 }
 
-/*------------------------------------------------------------------------MOBILE LOGO */
+/*------------------------------------------------------------------------MOBILE LOGO
+  Keeps the homepage logo within the screen width. */
 @media (max-width: 600px) {
     .logo {
         max-width: calc(100% - 32px);
@@ -418,7 +425,8 @@ body {
     margin: 0 auto 24px;
 }
 
-/*--------------------------------------------------------------------------TRIVIA PAGE */
+/*--------------------------------------------------------------------------TRIVIA PAGE
+  Background and layout styles for the trivia quiz. */
 .trivia-page {
     background: linear-gradient(135deg, var(--page-bg), var(--mainbg_miku));
 }
