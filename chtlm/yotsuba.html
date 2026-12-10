@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- -------------------------------------------------------------------------- DOCUMENT HEAD -->
 <head>
     <meta charset="UTF-8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -8,12 +9,25 @@
     <link rel="stylesheet" href="../css/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yotsuba Nakano</title>
+    <script src="../script.js"></script>
 </head>
+<!-- -------------------------------------------------------------------------- PAGE BODY -->
 <body class="yotsuba-page">
-    <a class="guns-link" href="https://guns.lol/multycolorus" target="_blank" rel="noopener noreferrer" aria-label="Visit my guns.lol profile">
-        <img src="../img/guns.png" alt="">
-        <span>&lt;more from me</span>
-    </a>
+    <!-- -------------------------------------------------------------------------- SITE MENU -->
+    <header class="entete">
+        <button id="burger" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">☰</button>
+        <nav class="menu" id="site-menu" aria-label="Site menu">
+            <a href="https://guns.lol/multycolorus" target="_blank" rel="noopener noreferrer">
+                <img src="../img/guns.png" alt="">
+                <span>More about me</span>
+            </a>
+            <a href="../trivia.html">
+                <img src="../img/trivia.png" alt="">
+                <span>Trivia</span>
+            </a>
+        </nav>
+    </header>
+    <!-- -------------------------------------------------------------------------- SUBPAGES QUICKNAV -->
     <nav class="quick-nav" aria-label="Character navigation">
         <a href="../index.html" aria-label="Home">
             <img class="quick-nav-logo" src="../img/LOGO.png" alt="The Quintessential Quintuplets">
@@ -25,9 +39,11 @@
             <a href="itsuki.html" aria-label="Itsuki Nakano"><img src="../img/itsuki-chibi.png" alt="Itsuki Nakano"></a>
         </div>
     </nav>
+    <!-- ------------------------------------------------------------ CHARACTER CARDS -->
     <div class="character-page-layout">
         <main class="character-card">
             <h1>Yotsuba Nakano</h1>
+            <!-- ---------------------------------------------------------------- OVERVIEW -->
             <section>
                 <h2>Overview</h2>
                 <p>Yotsuba is the fourth sibling among her quintuplet sisters.</p>
@@ -35,6 +51,7 @@
                     She is known for her energetic personality and her love of sports. 
                     Yotsuba's character is also distinguished by her trademark green ribbon, which she wears on her head.</p>
             </section>
+            <!-- ------------------------------------------------------------ APPEARANCE -->
             <section>
                 <h2>Appearance</h2>
                 <p>Yotsuba is a fair-skinned teenage girl with short, straight hair that stops just around her neck. 
@@ -43,6 +60,7 @@
                     Like her sisters, she has dark blue eyes, and is of average height</p>
                 <p>Yotsuba wears her uniform with a large butterfly-shaped tie and wears a sports bag. When at her home. she uses small-shaped pajamas.</p>
             </section>
+            <!-- ------------------------------------------------------------ PERSONALITY -->
             <section>
                 <h2>Personality</h2>
                 <p>Yotsuba is an active, cheerful and easy going girl. She talks in a loud, spontaneous and sometimes absent-minded manner. 
@@ -50,6 +68,7 @@
                 <p>While cheerful on the outside and towards others, she harbours feelings of inferiority towards her sisters and her own abilities. 
                     Because of this, she grew a desire to be different from sisters. She shortened her hair, put on a ribbon and excelled in extra-curricular activities.</p>
             </section>
+            <!-- --------------------------------------------------- ANECDOTES ALIGN -->
             <section class="anecdotes">
                 <h2>Anecdotes</h2>
                 <ul>
@@ -59,8 +78,10 @@
                 </ul>
             </section>
         </main>
+        <!-- ------------------------------------------- CHARACTER ART ON SUBPAGE -->
         <img class="character-art" src="../img/yotsuba-sub.png" alt="Yotsuba Nakano">
     </div>
+    <!-- --------------------------------------------------------------- FOOTER -->
     <footer class="site-footer">
         <img src="../img/footer.png" alt="">
     </footer>

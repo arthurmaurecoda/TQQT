@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
+<!-- -------------------------------------------------------------------------- DOCUMENT HEAD -->
 <head>
     <meta charset="UTF-8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -9,14 +10,27 @@
     <link rel="stylesheet" href="../css/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ichika Nakano</title>
+    <script src="../script.js"></script>
 </head>
 
+<!-- -------------------------------------------------------------------------- PAGE BODY -->
 <body class="ichika-page">
-    <a class="guns-link" href="https://guns.lol/multycolorus" target="_blank" rel="noopener noreferrer" aria-label="guns.lol profile">
-        <img src="../img/guns.png" alt="guns.lol profile">
-        <span>&lt;more from me</span>
-    </a>
+    <!-- -------------------------------------------------------------------------- SITE MENU -->
+    <header class="entete">
+        <button id="burger" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">☰</button>
+        <nav class="menu" id="site-menu" aria-label="Site menu">
+            <a href="https://guns.lol/multycolorus" target="_blank" rel="noopener noreferrer">
+                <img src="../img/guns.png" alt="">
+                <span>More about me</span>
+            </a>
+            <a href="../trivia.html">
+                <img src="../img/trivia.png" alt="">
+                <span>Trivia</span>
+            </a>
+        </nav>
+    </header>
     
+    <!-- -------------------------------------------------------------------------- SUBPAGES QUICKNAV -->
     <nav class="quick-nav" aria-label="Character navigation">
         <a href="../index.html" aria-label="Home">
             <img class="quick-nav-logo" src="../img/LOGO.png" alt="The Quintessential Quintuplets">
@@ -29,21 +43,25 @@
         </div>
     </nav>
 
+    <!-- ------------------------------------------------------------ CHARACTER CARDS -->
     <div class="character-page-layout">
         <main class="character-card">
             <h1>Ichika Nakano</h1>
+            <!-- ---------------------------------------------------------------- OVERVIEW -->
             <section>
                 <h2>Overview</h2>
                 <p>Ichika is the first of the Nakano quintuplets.
                     Being the eldest of the Nakano quintuplets, she plays the role of the big sister because she is trustworthy
                     to act as a leader within siblings despite the negligible age difference between her and her sisters.</p>
             </section>
+            <!-- ------------------------------------------------------------ APPEARANCE -->
             <section>
                 <h2>Appearance</h2>
                 <p>Ichika has very short hair with a lock on the right side. She has a white-pink hair color,
                     its notable accessory a unique earring. Like her sisters, she has dark blue eyes, and is medium height.</p>
                 <p>She wears her school uniform with a thin jacket attached to her waist, sometimes even an unbuttoned top.</p>
             </section>
+            <!-- ------------------------------------------------------------ PERSONALITY -->
             <section>
                 <h2>Personality</h2>
                 <p>Ichika acts like her sisters' older sister, 
@@ -57,6 +75,7 @@
                     blushing every time thoughts about it come to her mind.</p>
 
             </section>
+            <!-- --------------------------------------------------- ANECDOTES ALIGN -->
             <section class="anecdotes">
                 <h2>Anecdotes</h2>
                 <ul>
@@ -66,8 +85,10 @@
                 </ul>
             </section>
         </main>
+        <!-- ------------------------------------------- CHARACTER ART ON SUBPAGE -->
         <img class="character-art" src="../img/ichika-sub.png" alt="Ichika Nakano">
     </div>
+    <!-- --------------------------------------------------------------- FOOTER -->
     <footer class="site-footer">
         <img src="../img/footer.png" alt="">
     </footer>

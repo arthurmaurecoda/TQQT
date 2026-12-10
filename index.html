@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- -------------------------------------------------------------------------- DOCUMENT HEAD -->
 <head>
     <meta charset="UTF-8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -8,14 +9,28 @@
     <link rel="stylesheet" href="css/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Quintessential Quintuplets</title>
+    <script src="script.js"></script>
 </head>
+<!-- -------------------------------------------------------------------------- PAGE BODY -->
 <body>
-    <a class="guns-link" href="https://guns.lol/multycolorus" target="_blank" rel="noopener noreferrer" aria-label="Visit my guns.lol profile">
-        <img src="img/guns.png" alt="guns.lol link">
-        <span>&lt;more from me</span>
-    </a>
+    <!-- -------------------------------------------------------------------------- SITE MENU -->
+    <header class="entete">
+        <button id="burger" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">☰</button>
+        <nav class="menu" id="site-menu" aria-label="Site menu">
+            <a href="https://guns.lol/multycolorus" target="_blank" rel="noopener noreferrer">
+                <img src="img/guns.png" alt="">
+                <span>More about me</span>
+            </a>
+            <a href="trivia.html">
+                <img src="img/trivia.png" alt="">
+                <span>Trivia</span>
+            </a>
+        </nav>
+    </header>
+    <!-- ---------------------------------------------- MAIN LOGO -->
     <img src="img/LOGO.png" alt="The Quintessential Quintuplets logo" class="logo">
 
+    <!-- -------------------------------------------------------------------------------- CHARACTERS -->
     <nav class="characters" aria-label="Character pages">
         <a class="character-link" href="chtlm/ichika.html">
             <img src="img/Ichika_Nakano.png" alt="Ichika Nakano">
@@ -38,6 +53,7 @@
             <h2>Itsuki Nakano</h2>
         </a>
     </nav>
+    <!-- --------------------------------------------------------------- FOOTER -->
     <footer class="site-footer">
         <img src="img/footer.png" alt="">
     </footer>

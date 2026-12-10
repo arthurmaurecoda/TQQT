@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- -------------------------------------------------------------------------- DOCUMENT HEAD -->
 <head>
     <meta charset="UTF-8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -8,12 +9,25 @@
     <link rel="stylesheet" href="../css/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Miku Nakano</title>
+    <script src="../script.js"></script>
 </head>
+<!-- -------------------------------------------------------------------------- PAGE BODY -->
 <body class="miku-page">
-    <a class="guns-link" href="https://guns.lol/multycolorus" target="_blank" rel="noopener noreferrer" aria-label="Visit my guns.lol profile">
-        <img src="../img/guns.png" alt="">
-        <span>&lt;more from me</span>
-    </a>
+    <!-- -------------------------------------------------------------------------- SITE MENU -->
+    <header class="entete">
+        <button id="burger" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">☰</button>
+        <nav class="menu" id="site-menu" aria-label="Site menu">
+            <a href="https://guns.lol/multycolorus" target="_blank" rel="noopener noreferrer">
+                <img src="../img/guns.png" alt="">
+                <span>More about me</span>
+            </a>
+            <a href="../trivia.html">
+                <img src="../img/trivia.png" alt="">
+                <span>Trivia</span>
+            </a>
+        </nav>
+    </header>
+    <!-- -------------------------------------------------------------------------- SUBPAGES QUICKNAV -->
     <nav class="quick-nav" aria-label="Character navigation">
         <a href="../index.html" aria-label="Home">
             <img class="quick-nav-logo" src="../img/LOGO.png" alt="The Quintessential Quintuplets">
@@ -25,14 +39,17 @@
             <a href="itsuki.html" aria-label="Itsuki Nakano"><img src="../img/itsuki-chibi.png" alt="Itsuki Nakano"></a>
         </div>
     </nav>
+    <!-- ------------------------------------------------------------ CHARACTER CARDS -->
     <div class="character-page-layout">
         <main class="character-card">
             <h1>Miku Nakano</h1>
+            <!-- ---------------------------------------------------------------- OVERVIEW -->
             <section>
                 <h2>Overview</h2>
                 <p>Miku is the third sister of Nakano quintuplets. she has a bad relationship with modesty and 
                     cares little about her appearance compared to her sisters.</p>
             </section>
+            <!-- ------------------------------------------------------------ APPEARANCE -->
             <section>
                 <h2>Appearance</h2>
                 <p>Miku is an emotionless looking girl with medium-length brown hair that has strands 
@@ -42,6 +59,7 @@
                     she has part of her bangs cover her right eye. She also wears a ranzel.
                 </p>
             </section>
+            <!-- ------------------------------------------------------------ PERSONALITY -->
             <section>
                 <h2>Personality</h2>
                 <p>Miku is a silent and reserved girl who has a pessimistic way of thinking and low confidence, 
@@ -51,6 +69,7 @@
                     kisses Futaro on the cheek to wipe some cream and overall she gets pouty whenever another girl, especially one of her sisters, 
                     gets a little too close for comfort with Futaro.</p>
             </section>
+            <!-- --------------------------------------------------- ANECDOTES ALIGN -->
             <section class="anecdotes">
                 <h2>Anecdotes</h2>
                 <ul>
@@ -60,8 +79,10 @@
                 </ul>
             </section>
         </main>
+        <!-- ------------------------------------------- CHARACTER ART ON SUBPAGE -->
         <img class="character-art" src="../img/miku-sub.png" alt="Miku Nakano">
     </div>
+    <!-- --------------------------------------------------------------- FOOTER -->
     <footer class="site-footer">
         <img src="../img/footer.png" alt="">
     </footer>

@@ -10,6 +10,25 @@
     --mainbg_miku: #b6edff;
     --mainbg_yotsuba: #baffc1;
     --mainbg_itsuki: #ffc1c1;
+    --page-bg: #fefefe;
+    --text: #111111;
+    --surface-border: rgba(17, 17, 17, 0.16);
+}
+
+:root[data-theme="dark"]{
+    --bg_ichika: #978f27;
+    --bg_nino: #704875;
+    --bg_miku: #315a67;
+    --bg_yotsuba: #3d683f;
+    --bg_itsuki: #713d3d;
+    --mainbg_ichika: #383717;
+    --mainbg_nino: #46304a;
+    --mainbg_miku: #293f47;
+    --mainbg_yotsuba: #304834;
+    --mainbg_itsuki: #4a3030;
+    --page-bg: #17191f;
+    --text: #f5f5f5;
+    --surface-border: rgba(245, 245, 245, 0.22);
 }
 
 /*----------------------------------------------------------------------------------BODIES */
@@ -17,55 +36,129 @@ body {
     margin: 0;
     min-height: 100vh;
     line-height: 1.5;
-    background-color: #fefefe;
+    background-color: var(--page-bg);
     font-family: "Quintessential", serif;
-    color: #111111;
+    color: var(--text);
 }
 
 .ichika-page {
-    background: linear-gradient(to bottom, #fefefe, var(--mainbg_ichika));
+    background: linear-gradient(to bottom, var(--page-bg), var(--mainbg_ichika));
 }
 
 .nino-page {
-    background: linear-gradient(to bottom, #fefefe, var(--mainbg_nino));
+    background: linear-gradient(to bottom, var(--page-bg), var(--mainbg_nino));
 }
 
 .miku-page {
-    background: linear-gradient(to bottom, #fefefe, var(--mainbg_miku));
+    background: linear-gradient(to bottom, var(--page-bg), var(--mainbg_miku));
 }
 
 .yotsuba-page {
-    background: linear-gradient(to bottom, #fefefe, var(--mainbg_yotsuba));
+    background: linear-gradient(to bottom, var(--page-bg), var(--mainbg_yotsuba));
 }
 
 .itsuki-page {
-    background: linear-gradient(to bottom, #fefefe, var(--mainbg_itsuki));
+    background: linear-gradient(to bottom, var(--page-bg), var(--mainbg_itsuki));
 }
 
-/*---------------------------------------------------------------PFP GUNS LINK*/
-.guns-link {
+.theme-toggle {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 1000;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--surface-border);
+    border-radius: 50%;
+    background: var(--page-bg);
+    color: var(--text);
+    font: inherit;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.theme-toggle:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 3px;
+}
+
+/*--------------------------------------------------------------------------SITE MENU */
+.entete {
+    position: relative;
+    z-index: 20;
+    padding: 16px;
+}
+
+.entete a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.menu {
+    display: none;
     position: absolute;
-    top: 35px;
+    top: calc(100% - 8px);
     left: 16px;
-    z-index: 1;
+    z-index: 1000;
+    align-items: center;
+    gap: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #222222;
+}
+
+.menu.ouverte {
+    display: flex;
+}
+
+.menu a {
     display: flex;
     align-items: center;
     gap: 8px;
-    color: inherit;
-    text-decoration: none;
-    transform-origin: top left;
-    transition: transform 200ms ease;
+    padding: 6px 10px;
+    border-radius: 6px;
 }
 
-.guns-link:hover {
-    transform: scale(1.1);
+.menu a:hover {
+    background: rgba(255, 255, 255, 0.14);
 }
 
-.guns-link img {
+.menu img {
     display: block;
-    width: 67.2px;
-    height: auto;
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 6px;
 }
+
+#burger {
+    display: block;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #ededed;
+    color: #222222;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#burger:focus-visible,
+.menu a:focus-visible {
+    outline: 3px solid #ddf849;
+    outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+    .menu {
+        flex-direction: column;
+        align-items: stretch;
+        min-width: 190px;
+    }
+}
+
 /*---------------------------------------------------------------FOOTER */
 .site-footer {
     margin-top: 32px;
@@ -279,7 +372,7 @@ body {
     .characters img,
     .quick-nav-characters img,
     .quick-nav-logo,
-    .guns-link {
+    .trivia-home {
         transition: none;
     }
 }
@@ -314,4 +407,154 @@ body {
     width: 350px;
     height: auto;
     margin: 0 auto 24px;
+}
+
+/*--------------------------------------------------------------------------TRIVIA PAGE */
+.trivia-page {
+    background: linear-gradient(135deg, var(--page-bg), var(--mainbg_miku));
+}
+
+/*------------------------------------------------------------------TRIVIA CONTENT */
+.trivia-content {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 72px 20px 48px;
+}
+
+.trivia-content h1 {
+    margin: 0 0 28px;
+    text-align: center;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+/*--------------------------------------------------------------TRIVIA HOME TAB */
+.trivia-home {
+    display: block;
+    box-sizing: border-box;
+    width: 148px;
+    margin: 0 auto 14px;
+    padding: 8px 16px;
+    border: 1px solid var(--surface-border);
+    border-radius: 12px;
+    background: var(--page-bg);
+    transition: transform 180ms ease;
+}
+
+.trivia-home img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.trivia-home:hover {
+    transform: scale(1.06);
+}
+
+.trivia-home:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 3px;
+}
+
+/*--------------------------------------------------------------TRIVIA QUESTION CARDS */
+.trivia-form {
+    display: grid;
+    gap: 16px;
+}
+
+.trivia-form fieldset {
+    --question-accent: var(--bg_miku);
+    --question-bg: var(--mainbg_miku);
+    min-width: 0;
+    padding: 16px 20px;
+    border: 1px solid var(--surface-border);
+    border-left: 6px solid var(--question-accent);
+    border-radius: 14px;
+    background: linear-gradient(110deg, var(--question-bg), var(--page-bg));
+}
+
+/*-------------------------------------------------------TRIVIA CHARACTER CARD COLORS */
+.trivia-form fieldset:nth-child(5n + 1) {
+    --question-accent: var(--bg_ichika);
+    --question-bg: var(--mainbg_ichika);
+}
+
+.trivia-form fieldset:nth-child(5n + 2) {
+    --question-accent: var(--bg_nino);
+    --question-bg: var(--mainbg_nino);
+}
+
+.trivia-form fieldset:nth-child(5n + 3) {
+    --question-accent: var(--bg_miku);
+    --question-bg: var(--mainbg_miku);
+}
+
+.trivia-form fieldset:nth-child(5n + 4) {
+    --question-accent: var(--bg_yotsuba);
+    --question-bg: var(--mainbg_yotsuba);
+}
+
+.trivia-form fieldset:nth-child(5n) {
+    --question-accent: var(--bg_itsuki);
+    --question-bg: var(--mainbg_itsuki);
+}
+
+/*------------------------------------------------------------TRIVIA ANSWER OPTIONS */
+.trivia-form legend {
+    padding: 0 8px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/*--------------------------------------------------------------TRIVIA QUESTION PROMPT */
+.trivia-prompt {
+    margin: 4px 10px 12px;
+    font-size: 1.15rem;
+    font-weight: bold;
+}
+
+.trivia-form label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 7px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.trivia-form label:hover {
+    background: var(--surface-border);
+}
+
+.trivia-form input[type="radio"] {
+    flex: 0 0 auto;
+    margin: 6px 0 0;
+    accent-color: var(--question-accent);
+}
+
+/*--------------------------------------------------------------TRIVIA ANSWER REVEAL */
+.trivia-form details {
+    margin-top: 10px;
+    padding: 10px 10px 0;
+    border-top: 1px solid var(--surface-border);
+}
+
+.trivia-form summary {
+    width: fit-content;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.trivia-form details p {
+    margin: 8px 0 0;
+}
+
+/*--------------------------------------------------------------TRIVIA MOBILE LAYOUT */
+@media (max-width: 600px) {
+    .trivia-content {
+        padding: 72px 14px 32px;
+    }
+
+    .trivia-form fieldset {
+        padding: 14px 12px;
+    }
 }

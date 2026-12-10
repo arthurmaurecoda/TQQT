@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
+<!-- -------------------------------------------------------------------------- DOCUMENT HEAD -->
 <head>
     <meta charset="UTF-8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -9,14 +10,27 @@
     <link rel="stylesheet" href="../css/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nino Nakano</title>
+    <script src="../script.js"></script>
 </head>
 
+<!-- -------------------------------------------------------------------------- PAGE BODY -->
 <body class="nino-page">
-    <a class="guns-link" href="https://guns.lol/multycolorus" target="_blank" rel="noopener noreferrer" aria-label="Visit my guns.lol profile">
-        <img src="../img/guns.png" alt="">
-        <span>&lt;more from me</span>
-    </a>
+    <!-- -------------------------------------------------------------------------- SITE MENU -->
+    <header class="entete">
+        <button id="burger" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">☰</button>
+        <nav class="menu" id="site-menu" aria-label="Site menu">
+            <a href="https://guns.lol/multycolorus" target="_blank" rel="noopener noreferrer">
+                <img src="../img/guns.png" alt="">
+                <span>More about me</span>
+            </a>
+            <a href="../trivia.html">
+                <img src="../img/trivia.png" alt="">
+                <span>Trivia</span>
+            </a>
+        </nav>
+    </header>
 
+    <!-- -------------------------------------------------------------------------- SUBPAGES QUICKNAV -->
     <nav class="quick-nav" aria-label="Character navigation">
         <a href="../index.html" aria-label="Home">
             <img class="quick-nav-logo" src="../img/LOGO.png" alt="The Quintessential Quintuplets">
@@ -33,15 +47,18 @@
         </div>
     </nav>
 
+    <!-- ------------------------------------------------------------ CHARACTER CARDS -->
     <div class="character-page-layout">
         <main class="character-card">
             <h1>Nino Nakano</h1>
+            <!-- ---------------------------------------------------------------- OVERVIEW -->
             <section>
                 <h2>Overview</h2>
                 <p>Nino is the second eldest of the Nakano sisters, depicted as a confident, strong-willed and assertive character 
                     who is fiercely protective of her sisters. 
                     She is also known for her exceptional cooking skills which she uses to care for her family and others.</p>
             </section>
+            <!-- ------------------------------------------------------------ APPEARANCE -->
             <section>
                 <h2>Appearance</h2>
                 <p>Nino is a cute and cold-looking girl with waist-length, reddish-pink hair
@@ -50,6 +67,7 @@
                     Like her sisters, she has dark blue eyes, and is of average height. 
                     She wears a long-sleeved sweater that covers her uniform and a pair of white thigh-high socks.</p>
             </section>
+            <!-- ------------------------------------------------------------ PERSONALITY -->
             <section>
                 <h2>Personality</h2>
                 <p>Nino has an outgoing personality and is socially aware, resulting in her having many friends. 
@@ -59,6 +77,7 @@
                     she went as far as him from getting fired from his job as a tutor.
                 </p>
             </section>
+            <!-- --------------------------------------------------- ANECDOTES ALIGN -->
             <section class="anecdotes">
                 <h2>Anecdotes</h2>
                 <ul>
@@ -68,8 +87,10 @@
                 </ul>
             </section>
         </main>
+        <!-- ------------------------------------------- CHARACTER ART ON SUBPAGE -->
         <img class="character-art" src="../img/nino-sub.png" alt="Nino Nakano">
     </div>
+    <!-- --------------------------------------------------------------- FOOTER -->
     <footer class="site-footer">
         <img src="../img/footer.png" alt="">
     </footer>
