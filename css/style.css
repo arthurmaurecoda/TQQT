@@ -391,8 +391,7 @@ body {
     }
 }
 
-/*------------------------------------------------------------------------MOBILE LOGO
-  Keeps the homepage logo within the screen width. */
+/*------------------------------------------------------------------------MOBILE LOGO*/
 @media (max-width: 600px) {
     .logo {
         max-width: calc(100% - 32px);
@@ -477,7 +476,7 @@ body {
     gap: 16px;
 }
 
-.trivia-form fieldset {
+.trivia-form .trivia-question {
     --question-accent: var(--bg_miku);
     --question-bg: var(--mainbg_miku);
     min-width: 0;
@@ -488,33 +487,34 @@ body {
 }
 
 /*-------------------------------------------------------TRIVIA CHARACTER CARD COLORS */
-.trivia-form fieldset:nth-child(5n + 1) {
+.trivia-form .trivia-question:nth-child(5n + 1) {
     --question-accent: var(--bg_ichika);
     --question-bg: var(--mainbg_ichika);
 }
 
-.trivia-form fieldset:nth-child(5n + 2) {
+.trivia-form .trivia-question:nth-child(5n + 2) {
     --question-accent: var(--bg_nino);
     --question-bg: var(--mainbg_nino);
 }
 
-.trivia-form fieldset:nth-child(5n + 3) {
+.trivia-form .trivia-question:nth-child(5n + 3) {
     --question-accent: var(--bg_miku);
     --question-bg: var(--mainbg_miku);
 }
 
-.trivia-form fieldset:nth-child(5n + 4) {
+.trivia-form .trivia-question:nth-child(5n + 4) {
     --question-accent: var(--bg_yotsuba);
     --question-bg: var(--mainbg_yotsuba);
 }
 
-.trivia-form fieldset:nth-child(5n) {
+.trivia-form .trivia-question:nth-child(5n) {
     --question-accent: var(--bg_itsuki);
     --question-bg: var(--mainbg_itsuki);
 }
 
 /*------------------------------------------------------------TRIVIA ANSWER OPTIONS */
-.trivia-form legend {
+.trivia-question-title {
+    margin: 0 0 8px;
     padding: 0 8px;
     font-size: 1.2rem;
     font-weight: bold;
@@ -569,7 +569,7 @@ body {
         padding: 72px 14px 32px;
     }
 
-    .trivia-form fieldset {
+    .trivia-form .trivia-question {
         padding: 14px 12px;
     }
 }
