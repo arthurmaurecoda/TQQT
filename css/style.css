@@ -102,6 +102,9 @@ body {
     top: calc(100% - 8px);
     left: 16px;
     z-index: 1000;
+    box-sizing: border-box;
+    width: max-content;
+    max-width: calc(100vw - 32px);
     align-items: center;
     gap: 20px;
     padding: 12px;
@@ -115,6 +118,7 @@ body {
 
 .menu a {
     display: flex;
+    min-width: 0;
     align-items: center;
     gap: 8px;
     padding: 6px 10px;
@@ -127,8 +131,13 @@ body {
 
 .menu img {
     display: block;
+    flex: 0 0 40px;
     width: 40px;
+    min-width: 40px;
+    max-width: 40px;
     height: 40px;
+    min-height: 40px;
+    max-height: 40px;
     object-fit: cover;
     border-radius: 6px;
 }
@@ -147,15 +156,15 @@ body {
 
 #burger:focus-visible,
 .menu a:focus-visible {
-    outline: 3px solid #ddf849;
+    outline: 3px solid #e7e7e7;
     outline-offset: 3px;
 }
 
 @media (max-width: 767px) {
     .menu {
+        width: min(240px, calc(100vw - 32px));
         flex-direction: column;
         align-items: stretch;
-        min-width: 190px;
     }
 }
 
