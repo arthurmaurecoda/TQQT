@@ -60,7 +60,7 @@ body {
 .itsuki-page {
     background: linear-gradient(to bottom, var(--page-bg), var(--mainbg_itsuki));
 }
-
+/*-------------------------------------------------------------------------------------THEME TOGGLE BUTTON*/
 .theme-toggle {
     position: fixed;
     top: 16px;
@@ -79,9 +79,6 @@ body {
     cursor: pointer;
 }
 
-.theme-toggle:focus-visible {
-    outline: none;
-}
 
 /*--------------------------------------------------------------------------SITE MENU*/
 .entete {

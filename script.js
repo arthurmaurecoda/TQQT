@@ -4,10 +4,8 @@ const themeEnregistre = localStorage.getItem(storageKey);
 
 root.dataset.theme = themeEnregistre === "dark" ? "dark" : "light";
 
-/* -------------------------------------------------------------------------- THEME TOGGLE
-   create dark mode button and change the page theme */
+/* -------------------------------------------------------------------------- THEME TOGGLE*/
 document.addEventListener("DOMContentLoaded", () => {
-    /* Change every logo to the light or dark image. */
     const logos = document.querySelectorAll("img[data-light-src][data-dark-src]");
     const updateLogos = () => {
         logos.forEach((logo) => {
@@ -28,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
     button.setAttribute("aria-label", "Toggle color theme");
     document.body.appendChild(button);
 
-    /* Switch the theme and save it in the browser */
+    /*-------------------------------------------------------------------------- THEME TOGGLE/SAVE*/
     button.addEventListener("click", () => {
         root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
         const theme = root.dataset.theme;
@@ -37,8 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
         updateLogos();
     });
 
-    /* -------------------------------------------------------------------------- BURGER MENU
-       open and close the site menu on small and large screens */
+    /* -------------------------------------------------------------------------- BURGER MENU*/
     const burger = document.getElementById("burger");
     const menu = document.getElementById("site-menu");
 
