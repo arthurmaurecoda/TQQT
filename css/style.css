@@ -426,7 +426,7 @@ body {
 /*--------------------------------------------------------------------------TRIVIA PAGE
   Background and layout styles for the trivia quiz. */
 .trivia-page {
-    background: linear-gradient(135deg, var(--page-bg), var(--mainbg_miku));
+    background: var(--page-bg);
 }
 
 /*------------------------------------------------------------------TRIVIA CONTENT */
